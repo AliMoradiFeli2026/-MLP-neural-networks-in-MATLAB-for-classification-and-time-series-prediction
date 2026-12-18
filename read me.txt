@@ -1,0 +1,30 @@
+# Neural Network Training and Classification Using MATLAB
+
+## Overview
+Implementation of multilayer perceptron (MLP) neural networks in MATLAB for classification and time-series prediction. The project explores different network architectures, activation functions, and optimization algorithms.
+
+## Features
+- Three-layer and four-layer neural network architectures.
+- Iris dataset classification.
+- ECG time-series prediction.
+- Levenberg–Marquardt training.
+- Gradient Descent and Momentum-based training.
+- Adam optimization.
+- ReLU, Leaky ReLU, Logsig, and Tansig activation functions.
+- Hybrid activation functions with adjustable parameters.
+- Training and testing performance evaluation.
+- MSE and confusion matrix analysis.
+- Regression plots and training performance visualization.
+
+## Tools
+- MATLAB
+- Artificial Neural Networks
+- Machine Learning
+- Optimization Algorithms
+- Classification
+- Time-Series Prediction
+
+## Author
+Ali Moradi-Feli
+
+*Academic project – Neural Control*
